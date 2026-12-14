@@ -1,0 +1,40 @@
+{
+	"schemaVersion": 1,
+	"id": "super-fast-boat",
+	"version": "${version}",
+	"name": "Super Fast Boat",
+	"description": "Ice-bottomed boats that ride on their own ice road. Speed comes from vanilla ice physics and stacks on real ice.",
+	"authors": [
+		"CCiChara"
+	],
+	"contact": {
+		"sources": "https://github.com/Ci-Charaaaa/super-fast-boat"
+	},
+	"license": "Apache-2.0",
+	"icon": "assets/super-fast-boat/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.chara.SuperFastBoat"
+		],
+		"client": [
+			"com.chara.client.SuperFastBoatClient"
+		],
+		"fabric-datagen": [
+			"com.chara.client.SuperFastBoatDataGenerator"
+		]
+	},
+	"mixins": [
+		"super-fast-boat.mixins.json",
+		{
+			"config": "super-fast-boat.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.4",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
