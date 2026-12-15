@@ -25,16 +25,15 @@
 		]
 	},
 	"mixins": [
-		"super-fast-boat.mixins.json",
-		{
-			"config": "super-fast-boat.client.mixins.json",
-			"environment": "client"
-		}
+		"super-fast-boat.mixins.json"
 	],
 	"depends": {
 		"fabricloader": ">=0.20.1",
 		"minecraft": "~26.4",
 		"java": ">=25",
 		"fabric-api": "*"
+	},
+	"suggests": {
+		"some-interesting": "*"
 	}
 }
