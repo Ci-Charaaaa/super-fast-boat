@@ -1,8 +1,8 @@
 {
-  "item.super-fast-boat.fast_boat_ice": "Fast Boat (Ice)",
-  "item.super-fast-boat.fast_boat_packed_ice": "Fast Boat (Packed Ice)",
-  "item.super-fast-boat.fast_boat_blue_ice": "Fast Boat (Blue Ice)",
-  "entity.super-fast-boat.fast_boat_ice": "Fast Boat (Ice)",
-  "entity.super-fast-boat.fast_boat_packed_ice": "Fast Boat (Packed Ice)",
-  "entity.super-fast-boat.fast_boat_blue_ice": "Fast Boat (Blue Ice)"
+  "item.super-fast-boat.fast_boat_ice": "Oak Ice Boat",
+  "item.super-fast-boat.fast_boat_packed_ice": "Oak Packed Ice Boat",
+  "item.super-fast-boat.fast_boat_blue_ice": "Oak Blue Ice Boat",
+  "entity.super-fast-boat.fast_boat_ice": "Oak Ice Boat",
+  "entity.super-fast-boat.fast_boat_packed_ice": "Oak Packed Ice Boat",
+  "entity.super-fast-boat.fast_boat_blue_ice": "Oak Blue Ice Boat"
 }

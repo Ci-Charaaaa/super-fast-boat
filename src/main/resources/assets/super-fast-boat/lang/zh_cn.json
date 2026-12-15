@@ -1,8 +1,8 @@
 {
-  "item.super-fast-boat.fast_boat_ice": "快速船（冰）",
-  "item.super-fast-boat.fast_boat_packed_ice": "快速船（浮冰）",
-  "item.super-fast-boat.fast_boat_blue_ice": "快速船（蓝冰）",
-  "entity.super-fast-boat.fast_boat_ice": "快速船（冰）",
-  "entity.super-fast-boat.fast_boat_packed_ice": "快速船（浮冰）",
-  "entity.super-fast-boat.fast_boat_blue_ice": "快速船（蓝冰）"
+  "item.super-fast-boat.fast_boat_ice": "橡木冰船",
+  "item.super-fast-boat.fast_boat_packed_ice": "橡木浮冰船",
+  "item.super-fast-boat.fast_boat_blue_ice": "橡木蓝冰船",
+  "entity.super-fast-boat.fast_boat_ice": "橡木冰船",
+  "entity.super-fast-boat.fast_boat_packed_ice": "橡木浮冰船",
+  "entity.super-fast-boat.fast_boat_blue_ice": "橡木蓝冰船"
 }
