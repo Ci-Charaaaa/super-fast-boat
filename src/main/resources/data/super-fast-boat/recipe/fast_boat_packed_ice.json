@@ -3,11 +3,11 @@
   "group": "boat",
   "key": {
     "E": "minecraft:emerald",
-    "B": "#minecraft:boats",
+    "B": "minecraft:oak_boat",
     "I": "minecraft:packed_ice"
   },
   "pattern": [
-    "E.E",
+    "E E",
     "EBE",
     "III"
   ],

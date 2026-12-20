@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "boat",
+  "key": {
+    "E": "minecraft:emerald",
+    "B": "minecraft:jungle_boat",
+    "I": "minecraft:blue_ice"
+  },
+  "pattern": [
+    "E E",
+    "EBE",
+    "III"
+  ],
+  "result": {
+    "id": "super-fast-boat:fast_boat_jungle_blue_ice"
+  }
+}

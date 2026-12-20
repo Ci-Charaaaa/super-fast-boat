@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "super-fast-boat:item/fast_boat_pale_oak_packed_ice"
+  }
+}

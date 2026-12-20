@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "boat",
+  "key": {
+    "E": "minecraft:emerald",
+    "B": "minecraft:spruce_boat",
+    "I": "minecraft:ice"
+  },
+  "pattern": [
+    "E E",
+    "EBE",
+    "III"
+  ],
+  "result": {
+    "id": "super-fast-boat:fast_boat_spruce_ice"
+  }
+}

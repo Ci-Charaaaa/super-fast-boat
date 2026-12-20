@@ -3,12 +3,19 @@ plugins {
 	id 'maven-publish'
 }
 
+// 版本号与组统一在 gradle.properties 中维护（mod_version / maven_group）
+version = project.mod_version
+group = project.maven_group
+
+// 产物命名与 some-interesting 保持一致：<模组名>-<MC版本>-<版本号>.jar
+base {
+	archivesName = "super-fast-boat-${project.minecraft_version}"
+}
+
 repositories {
-	// Add repositories to retrieve artifacts from in here.
-	// You should only use this when depending on other mods because
-	// Loom adds the essential maven repositories to download Minecraft and libraries from automatically.
-	// See https://docs.gradle.org/current/userguide/declaring_repositories.html
-	// for more information about repositories.
+	// 需要依赖其他模组时，在这里添加对应的仓库；
+	// 通常不用手动添加：Loom 会自动配好 Minecraft 与依赖库所需的 Maven 仓库。
+	// 详见：https://docs.gradle.org/current/userguide/declaring_repositories.html
 }
 
 loom {
@@ -30,12 +37,19 @@ fabricApi {
 }
 
 dependencies {
-	// To change the versions see the gradle.properties file
+	// 版本号统一在 gradle.properties 中修改
 	minecraft "com.mojang:minecraft:${project.minecraft_version}"
 	implementation "net.fabricmc:fabric-loader:${project.loader_version}"
 
-	// Fabric API. This is technically optional, but you probably want it anyway.
+	// Fabric API：严格来说是可选的，但本模组要用到，所以保留。
 	implementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_api_version}"
+
+	// some-interesting 兼容层（升锻台配方）：只以编译期依赖引用同级仓库产出的 API jar，
+	// 不会被打进本模组，运行时也不强制存在（入口处用 isModLoaded 守卫）。
+	compileOnly fileTree("../some-interesting-26.1.1/build/libs") {
+		include "some_interesting-26.4-*.jar"
+		exclude "*-sources.jar"
+	}
 }
 
 processResources {
@@ -52,9 +66,8 @@ tasks.withType(JavaCompile).configureEach {
 }
 
 java {
-	// Loom will automatically attach sourcesJar to a RemapSourcesJar task and to the "build" task
-	// if it is present.
-	// If you remove this line, sources will not be generated.
+	// 如果存在 sourcesJar，Loom 会自动把它挂到 build 任务上。
+	// 删掉下面这行就会关闭源码包生成。
 	withSourcesJar()
 
 	sourceCompatibility = JavaVersion.VERSION_25
@@ -70,7 +83,7 @@ jar {
 	}
 }
 
-// configure the maven publication
+// 配置 Maven 发布
 publishing {
 	publications {
 		create("mavenJava", MavenPublication) {
@@ -80,9 +93,9 @@ publishing {
 
 	// See https://docs.gradle.org/current/userguide/publishing_maven.html for information on how to set up publishing.
 	repositories {
-		// Add repositories to publish to here.
-		// Notice: This block does NOT have the same function as the block in the top level.
-		// The repositories here will be used for publishing your artifact, not for
-		// retrieving dependencies.
+		// 发布目标仓库在这里配置：
+		// https://docs.gradle.org/current/userguide/publishing_maven.html
+		// 注意：这里只用于发布产物，与文件顶部的仓库块作用不同（那里用来拉取依赖）。
 	}
 }
+

@@ -1,5 +1,5 @@
 package com.chara.client.datagen;
 
 public class FastBoatModelProvider {
-	// TODO: generate item definitions and item models for the three fast boats
+	// TODO: 生成三个快船的物品定义与物品模型
 }
