@@ -39,11 +39,20 @@ replay_*.log
 *.hprof
 *.jfr
 
-# private design / handover notes (not uploaded)
+# 本地设计文档、交接文档与工作记录（不发布到 GitHub）
 
 docs/
 .workbuddy/
 
-# local scratch files
+# 除 README.md 外，其余 Markdown 说明一律不入库
+
+*.md
+!README.md
+
+# 本地草稿/临时文档与预览产物
 
 *.miora
+*.tmp
+*.bak
+notes/
+drafts/
