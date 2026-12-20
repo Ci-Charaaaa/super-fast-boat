@@ -3,7 +3,7 @@
 	"id": "super-fast-boat",
 	"version": "${version}",
 	"name": "Super Fast Boat",
-	"description": "Ice-bottomed boats that ride on their own ice road. Speed comes from vanilla ice physics and stacks on real ice.",
+	"description": "船底带冰的快船：自带冰面滑行速度，真实冰面上还能叠加；10 种木材 × 3 种冰底（冰 / 浮冰 / 蓝冰）。Ice-bottomed boats that ride on their own ice road: built-in ice-road speed that stacks on real ice, 10 woods × 3 ice tiers.",
 	"authors": [
 		"CCiChara"
 	],
