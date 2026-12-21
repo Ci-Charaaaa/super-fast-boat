@@ -60,7 +60,7 @@ tag 与 Release 命名与 Some Interesting 保持一致：
 
 ### 许可
 
-Apache License 2.0，详见 [LICENSE](LICENSE)。
+MITNC-1.0（MIT + NO CLAUDE，基于 MIT 的宽松许可，但明确排除 Anthropic, PBC 及其关联方），详见 [LICENSE](LICENSE)。
 
 ---
 
@@ -120,4 +120,4 @@ Pushing such a tag runs `.github/workflows/release.yml`, builds the jar and publ
 
 ### License
 
-Apache License 2.0. See [LICENSE](LICENSE).
+MITNC-1.0 (MIT + NO CLAUDE), an MIT-style source-available license that excludes Anthropic, PBC and its affiliates. See [LICENSE](LICENSE).
